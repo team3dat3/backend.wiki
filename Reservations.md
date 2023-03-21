@@ -35,7 +35,7 @@ Creates a new reservation.
 
 | Parameter         | Type    | Required | Description                            |
 |-------------------|---------|----------|----------------------------------------|
-| reservationRequest | Object | Yes      | An object representing the reservation to create. |
+| checkedIn         | boolean | No       | Determines if the reservation is checked in |
 
 ### Update an Existing Reservation
 PATCH `/`
@@ -45,7 +45,8 @@ Updates an existing reservation.
 
 | Parameter         | Type    | Required | Description                            |
 |-------------------|---------|----------|----------------------------------------|
-| reservationRequest | Object | Yes      | An object representing the updated reservation. |
+| id                | int     | Yes      | The ID of the reservation to update.   |
+| checkedIn         | boolean | No       | Determines if the reservation is checked in |
 
 ### Delete an Existing Reservation
 DELETE `/`
