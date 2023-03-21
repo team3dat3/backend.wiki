@@ -1,6 +1,5 @@
 # Reservation Controller API Documentation
 
-**Author:** Nicolai Berg Andersen  
 **Description:** This API allows users to manage reservations.  
 
 ## Base URL
